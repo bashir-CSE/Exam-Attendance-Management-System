@@ -47,13 +47,6 @@ Contains dropdown options for the form:
 - Branch names
 - Course levels
 
-## Browser Compatibility
-
-- Chrome (recommended)
-- Firefox
-- Safari
-- Edge
-
 ## Contributing
 
 This project was developed by Md. Bashir Ahmed, Former Officer – IT, on behalf of the Examination Department, ALOHA Bangladesh.
@@ -66,6 +59,3 @@ For questions or feedback:
 - GitHub: https://github.com/bashir-CSE
 - LinkedIn: https://www.linkedin.com/in/bashir-6923131b0/
 
-## License
-
-This project is for internal use within ALOHA Bangladesh.
